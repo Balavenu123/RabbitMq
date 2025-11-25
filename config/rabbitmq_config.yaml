@@ -1,0 +1,21 @@
+rabbitmq:
+  host: "127.0.0.1"
+  port: 5672
+  username: "guest"
+  password: "guest"
+  virtual_host: "/"
+  heartbeat: 60
+  blocked_connection_timeout: 30
+
+exchanges:
+  - name: "events"
+    type: "topic"
+    durable: true
+
+  - name: "broadcast"
+    type: "fanout"
+    durable: true
+
+queues:
+  - name: "worker.queue"
+    durable: true

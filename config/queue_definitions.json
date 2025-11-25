@@ -1,0 +1,9 @@
+{
+  "bindings": [
+    {
+      "exchange": "events",
+      "queue": "worker.queue",
+      "routing_key": "event.*"
+    }
+  ]
+}
